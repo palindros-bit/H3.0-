@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-50: #f4f9f2;
+  --color-brand-100: #e9f3e5;
+  --color-brand-200: #d3e7cc;
+  --color-brand-300: #bddbb3;
+  --color-brand-400: #a7cf9a;
+  --color-brand-500: #91c381;
+  --color-brand-600: #87be77;
+  --color-brand-700: #79ab6b;
+  --color-brand-800: #6b985f;
+  --color-brand-900: #5d8553;
+  --color-brand-950: #4f7247;
+
+  --color-emerald-50: #f6f8f1;
+  --color-emerald-100: #edf1e3;
+  --color-emerald-200: #dbe3c7;
+  --color-emerald-300: #c9d5ab;
+  --color-emerald-400: #b7c78f;
+  --color-emerald-500: #aebf86;
+  --color-emerald-600: #9ba976;
+  --color-emerald-700: #889366;
+  --color-emerald-800: #757e57;
+  --color-emerald-900: #626948;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
